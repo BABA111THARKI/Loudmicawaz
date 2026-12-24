@@ -1,0 +1,9 @@
+Package: com.baba.loudmicawaz
+Name: Loudmicawaz
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Mic full loud
+Maintainer: BABA
+Author: BABA
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 11.0)
