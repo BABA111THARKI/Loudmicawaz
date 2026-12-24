@@ -3,13 +3,9 @@ on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
-    container: ghcr.io/theos/theos:latest
     steps:
       - uses: actions/checkout@v4
-      - name: SDK lagao
-        run: |
-          git clone https://github.com/theos/sdks.git /tmp/sdks
-          cp -r /tmp/sdks/iPhoneOS11.2.sdk $THEOS/sdks/
+      - uses: Randomblock1/theos-action@v1
       - name: Deb banao
         run: make package FINALPACKAGE=1
       - uses: actions/upload-artifact@v4
