@@ -1,4 +1,4 @@
-TARGET := iphone:clang:11.2:11.0
+TARGET := iphone:clang:latest:11.0
 ARCHS = arm64
 INSTALL_TARGET_PROCESSES = mediaserverd
 
